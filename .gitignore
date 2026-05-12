@@ -1,0 +1,36 @@
+# Python/cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.packvenv/
+
+# Build artifacts
+build/
+dist/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+**/token.json
+**/token_test.json
+**/credentials.json
+PhotoDeck_API_Key.txt
+envsetting.md
+
+# Generated local files
+_pid_preview/
+pid_index.json
+
+# local machine files
+.codex
+*.lnk
+*.log

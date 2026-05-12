@@ -1,0 +1,10 @@
+google-api-python-client>=2.188.0
+google-auth-httplib2>=0.3.0
+google-auth-oauthlib>=1.2.4
+playwright>=1.49.0
+reportlab>=4.4.9
+weasyprint>=68.0
+python-dotenv>=1.0.1
+openpyxl>=3.1.5
+PyQt6>=6.7.0
+pyinstaller>=6.0.0
